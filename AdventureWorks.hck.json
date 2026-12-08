@@ -612,7 +612,8 @@
           "type": "reference",
           "hackoladeMeta": {},
           "error": {
-            "name": false
+            "name": false,
+            "code": false
           },
           "compositeKey": [
             "timeUnitpartitionKey",
@@ -652,7 +653,7 @@
           "primaryKey": false,
           "childType": "numeric",
           "type": "numeric",
-          "name": "StandardCost",
+          "name": "StandardCostNew",
           "isActivated": true,
           "required": true,
           "relationshipType": "",
@@ -3133,7 +3134,7 @@
     "61c25382-4b8d-11ec-ae71-d5c74b0d4990": "NameProduct",
     "61c25383-4b8d-11ec-ae71-d5c74b0d4990": "ProductNumber",
     "61c25384-4b8d-11ec-ae71-d5c74b0d4990": "Color",
-    "61c25385-4b8d-11ec-ae71-d5c74b0d4990": "StandardCost",
+    "61c25385-4b8d-11ec-ae71-d5c74b0d4990": "StandardCostNew",
     "61c25386-4b8d-11ec-ae71-d5c74b0d4990": "ListPrice",
     "61c25387-4b8d-11ec-ae71-d5c74b0d4990": "Size",
     "61c25388-4b8d-11ec-ae71-d5c74b0d4990": "Weight",
@@ -3458,16 +3459,16 @@
       "code": false
     }
   },
-  "lastModifTS": "2026-07-16T08:32:40.036Z",
-  "persistenceSchemaVersion": "8",
+  "lastModifTS": "2026-12-08T13:44:19.684Z",
+  "persistenceSchemaVersion": "9",
   "isCreatedByPlugin": true,
   "pluginInformation": {
     "pluginName": "BigQuery",
-    "pluginVersion": "0.2.29",
+    "pluginVersion": "0.2.33",
     "pluginEngineVersion": "1.0.0"
   },
   "applicationInformation": {
-    "version": "8.12.4"
+    "version": "9.0.4"
   },
   "code": "thisistechname",
   "settings": {
